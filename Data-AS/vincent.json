@@ -95,6 +95,15 @@
       "done": "- Intervention de nuit sur les FH SBM",
       "future": "",
       "effort": "light"
+    },
+    {
+      "id": "id_8wph5asy",
+      "category": "FH",
+      "customCategory": "",
+      "title": "Outil de calcul de perte pluie",
+      "done": "- Poursuite d'élaboration de l'outil HTML \"Calculateur_FH_Pluie\"\n- Travail sur \"Prédiction_propa_UIT-R P.530-19\"",
+      "future": "",
+      "effort": "light"
     }
   ]
 }
