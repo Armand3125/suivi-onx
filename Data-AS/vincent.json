@@ -113,6 +113,15 @@
       "done": "- Travail sur site survey FH Trigny\n- Réunion [MARS] Point rénovation FH Trigny\n- Travail sur Visio \"Architecture_CRNA_EST_TRIGNY\"\n- Réunion Bilan de liaison Trigny \n- Réunion FH Trigny et Sainte-Baume",
       "future": "",
       "effort": "light"
+    },
+    {
+      "id": "id_hg4s1m3r",
+      "category": "Prérequis CATIA",
+      "customCategory": "",
+      "title": "CATIA Toulouse",
+      "done": "- Réunion [CATIA TLS] CRA n°14 \n- Travail sur le Visio \"Air-Sol Architecture RAIATEA-CATIA Toulouse\"",
+      "future": "",
+      "effort": "light"
     }
   ]
 }
