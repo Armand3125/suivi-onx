@@ -84,11 +84,11 @@
       "category": "Centralisation",
       "customCategory": "",
       "title": "Cent - 002 Sourcing STAR",
-      "done": "Présentation des besoins et animation des ateliers avec les intégrateurs et les industriels.",
-      "future": "Atelier de présentation du STAR avec R&S le 23/11",
+      "done": "Atelier de présentation du STAR avec R&S \nRéunion présentation de la solution de SITTI",
+      "future": "Analyse des retours des industriels et des intégrateurs",
       "effort": "light",
       "status": "En cours",
-      "priority": "Haute",
+      "priority": "Basse",
       "start": "",
       "due": "",
       "taskType": "",
@@ -105,7 +105,7 @@
         {
           "memberId": "mohammed-benyahia-ge1d4s",
           "weight": 50,
-          "progress": 20
+          "progress": 0
         }
       ],
       "notes": {
