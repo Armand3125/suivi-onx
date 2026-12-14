@@ -309,7 +309,7 @@
       "category": "Formation",
       "customCategory": "",
       "title": "Réunion interne",
-      "done": "Sujet Digiconf V3, trouver une alternative pour mettre à jour facilement et régulièrement par les centres les données de ref Freq.",
+      "done": "Maj de ref-freq",
       "future": "Préparer une réunion avec Resca pour voir si leur solution est compatible avec notre besoin.",
       "effort": "light",
       "status": "Non renseigné",
@@ -372,7 +372,7 @@
       "contact": "",
       "reference": "",
       "meeting": "",
-      "archived": false,
+      "archived": true,
       "assignments": [
         {
           "memberId": "armand",
