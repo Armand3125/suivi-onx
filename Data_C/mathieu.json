@@ -113,6 +113,15 @@
       "done": "- Suivi CRA et activité site\n- Reprise des activités CATIA Toulouse suite au départ du projet de Alexandra",
       "future": "",
       "effort": "heavy"
+    },
+    {
+      "id": "id_corsjjom",
+      "category": "Transition",
+      "customCategory": "",
+      "title": "Relecture GT Transition Marseille",
+      "done": "- Relecture et retour GT Transition Marseille sur la partie téléphone T0 et SIP",
+      "future": "",
+      "effort": "light"
     }
   ]
 }
