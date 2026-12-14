@@ -286,8 +286,13 @@
       "assignments": [
         {
           "memberId": "mohammed-benyahia-ge1d4s",
-          "weight": 100,
-          "progress": null
+          "weight": 50,
+          "progress": 100
+        },
+        {
+          "memberId": "arbi-torkhani-fxpbno",
+          "weight": 50,
+          "progress": 100
         }
       ],
       "notes": {}
