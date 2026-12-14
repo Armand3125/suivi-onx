@@ -421,6 +421,32 @@
         }
       ],
       "notes": {}
+    },
+    {
+      "id": "task-us-8f196986d1",
+      "category": "AGLAE",
+      "customCategory": "",
+      "title": "AGALE 004 | Etude de sécurité",
+      "done": "- Remplissage de la fiche navette du produit STAR AGLAE\n- Réunions de cadrage avec l'équipe sécurité",
+      "future": "- Etude de sécurité",
+      "effort": "light",
+      "status": "En cours",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "arbi-torkhani-fxpbno",
+          "weight": 100,
+          "progress": 100
+        }
+      ],
+      "notes": {}
     }
   ]
 }
