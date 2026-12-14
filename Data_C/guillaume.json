@@ -11,8 +11,8 @@
       "category": "CATIA Nantes",
       "customCategory": "",
       "title": "Préparation des équipements de transition Téléphonie",
-      "done": "- Installation et configuration des SIP Proxy Transition\n- Installation et configuration des Médiants\n- Installation et configuration du PC Transition et switch Netgear",
-      "future": "Envoi du matériel sur le site de Nantes",
+      "done": "- Installation et configuration des SIP Proxy Transition\n- Installation et configuration des Médiants\n- Installation et configuration du PC Transition et switch Netgear\n\nMatérie envoyé le 14/12/2026",
+      "future": "- Installation sur le site de Nantes\n- Vérification câblage + fonctionnement lors des déplacements de janvier",
       "effort": "heavy"
     },
     {
