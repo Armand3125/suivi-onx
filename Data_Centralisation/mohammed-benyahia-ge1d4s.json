@@ -14,6 +14,15 @@
       "relay": "",
       "part": "Journée",
       "note": ""
+    },
+    {
+      "id": "id_920m7nxb",
+      "type": "Congé",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "relay": "",
+      "part": "Journée",
+      "note": "Malade"
     }
   ],
   "activities": [
