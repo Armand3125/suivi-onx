@@ -11,8 +11,8 @@
       "category": "Secbox",
       "customCategory": "",
       "title": "Format des logs pour le SOC",
-      "done": "Retour arrière de la part du SOC sur la guide de journalisation",
-      "future": "- D'autres ateliers sont organisés pour valider le format des logs CATIA N et travailler de la même manière sur le format des logs de CATIA S\n- Prochain atelier prévu le 26 Novembre avec le SOC Bordeaux pour validation de la configuration à la DTI",
+      "done": "Retour arrière de la part du SOC sur la guide de journalisation\n\n- Redéploiement des serveurs de log \n- Configuration de auditd + rsyslogd pour correspondre au nouveau (ancien) guide de journalisation",
+      "future": "- A adapter pour le Secours \n\n- Action en attente en attendant une stabilisation du guide de la part du SOC.",
       "effort": "heavy"
     },
     {
