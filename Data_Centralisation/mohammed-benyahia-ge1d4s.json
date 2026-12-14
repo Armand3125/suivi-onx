@@ -25,15 +25,6 @@
       "note": "Malade"
     },
     {
-      "id": "id_gaecfrb7",
-      "type": "Congé",
-      "start": "2026-12-24",
-      "end": "2026-12-24",
-      "relay": "",
-      "part": "Journée",
-      "note": ""
-    },
-    {
       "id": "id_8v4e5jek",
       "type": "Déplacement",
       "start": "2026-12-10",
