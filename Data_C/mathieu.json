@@ -113,6 +113,15 @@
       "done": "- Relecture et retour GT Transition Marseille sur la partie téléphone T0 et SIP",
       "future": "",
       "effort": "light"
+    },
+    {
+      "id": "id_lzy8mp2n",
+      "category": "CATIA Toulouse",
+      "customCategory": "",
+      "title": "Préparation MoM",
+      "done": "- Installation de la table OPE (Câblage, étiquetage, KVM ...) avec tous les clients \n- Installation des équipements de transition et câblage\n- Mise à niveau de la conf Secours OPE\n- Mise à niveau de la conf Normal OPE\n- Mise à niveau de la conf baie SAT\n- Test de la radio \n- Test du patch NARCISSE (KO pour le moment)",
+      "future": "- Conf + Test de la téléphonie\n- Test NARCISSE\n- Test SECBOX + Anemone\n- Test NTP",
+      "effort": "heavy"
     }
   ]
 }
