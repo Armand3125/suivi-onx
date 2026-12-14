@@ -39,7 +39,7 @@
       "customCategory": "",
       "title": "Adaptation composants supervision de la Transition",
       "done": "Récupération et adaptation de la supervision des composants de Supervision Panorama du SIP PROXY Transition et du MEDIANT",
-      "future": "Installation de ces composants de supervision sur le site de Blagnac",
+      "future": "Adaptation à refaire dans une version Panorama 2020. A deployer à Nantes idéalement en janvier. Faire le support pour toulouse et marseille.",
       "effort": "light"
     },
     {
@@ -94,15 +94,6 @@
       "title": "Note de transition TRS",
       "done": "Relecture de la note de transition générique livrée par TRS",
       "future": "En attente d'une nouvelle version par TRS.",
-      "effort": "light"
-    },
-    {
-      "id": "id_g7bf2iuo",
-      "category": "Supervision",
-      "customCategory": "",
-      "title": "Note supervision IRIF CATIA avec ASTRID",
-      "done": "Rédaction d'une note sur la supervision de l'IRIF CATIA avec ASTRID",
-      "future": "",
       "effort": "light"
     },
     {
