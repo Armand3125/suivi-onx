@@ -353,7 +353,7 @@
       "future": "Consolidation, réponses aux commentaires des relecteurs et mise à jour des exigences TEL",
       "effort": "heavy",
       "status": "Non renseigné",
-      "priority": "Non renseignée",
+      "priority": "Moyenne",
       "start": "",
       "due": "",
       "taskType": "",
@@ -365,7 +365,7 @@
         {
           "memberId": "arbi-torkhani-fxpbno",
           "weight": 100,
-          "progress": null
+          "progress": 100
         }
       ],
       "notes": {}
