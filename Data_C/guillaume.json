@@ -111,7 +111,7 @@
       "customCategory": "",
       "title": "Installation, configuration sur site",
       "done": "",
-      "future": "Lors des prochains déplacement sur site de Nantes : \n- Installation, configuration des clients Main (ThinClient)\n- Vérification conf Main\n- Installation, configuration supervision Astrid\n- Installation, configuration GSRT\n- Vérification cablage et configuration transition téléphone\n- Vérification NTP\n- Vérification Patch Narcisse\n- Vérification conf Baie Sat",
+      "future": "Lors des prochains déplacement sur site de Nantes en janvier : \n- Installation, configuration des clients Main (ThinClient)\n- Vérification conf Main\n- Installation, configuration supervision Astrid\n- Installation, configuration GSRT\n- Vérification cablage et configuration transition téléphone\n- Vérification NTP\n- Vérification Patch Narcisse\n- Vérification conf Baie Sat",
       "effort": "light"
     }
   ]
