@@ -5,6 +5,26 @@
   "travel": "La Réunion 01/27\nLa Réunion 02/27",
   "leave": "27 novembre au 7 décembre inclus\n24 décembre au 4 janvier",
   "remark": "Forte charge de travail en fin octobre. ",
+  "availability": [
+    {
+      "id": "id_zkrr06ac",
+      "type": "Congé",
+      "start": "2026-12-25",
+      "end": "2026-12-25",
+      "relay": "",
+      "part": "Journée",
+      "note": "Noël"
+    },
+    {
+      "id": "id_ilpx9f2o",
+      "type": "Congé",
+      "start": "2026-12-28",
+      "end": "2026-12-31",
+      "relay": "",
+      "part": "Journée",
+      "note": "Noël"
+    }
+  ],
   "activities": [
     {
       "id": "armand-s02",
@@ -13,7 +33,24 @@
       "title": "Radio mobile / couverture",
       "done": "Tracés de couverture / radio mobile.",
       "future": "Tracés de couverture / radio mobile. Référentiel fréquences : mise à jour du document.",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "armand-s03",
@@ -22,7 +59,24 @@
       "title": "CONF_TELERAD",
       "done": "Discussion avec Fred sur les paramètres des 2G que je ne comprenais pas notamment sur les compresseurs",
       "future": "Lecture de document à faire",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "armand-s04",
@@ -31,7 +85,24 @@
       "title": "La Réunion",
       "done": "TRS annonce un déploiement pour 2029 des liaison S-Digivoi, modification du planning et commande des chargeurs en attente.",
       "future": "Discussion avec le SNA OI et DO3 sur la marche à suivre.",
-      "effort": "heavy"
+      "effort": "heavy",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "armand-s05",
@@ -40,7 +111,24 @@
       "title": "Bastia",
       "done": "Les contrôleurs de Bastia ne sont pas satisfait et le passage en 8.33 kHz de MLE complique l'identification du problème",
       "future": "En attente jusqu’à la clarification des problématiques dues au passage en 8.33 kHz de MLE",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "armand-s06",
@@ -49,7 +137,24 @@
       "title": "SPM",
       "done": "Envoi du matériel et suivi des échanges. Rédaction d'une étude de couverture pour le cas d'une antenne sur pylonet en attendant la construction du nouveau pylône d'Orange (environ 2ans d'attente)",
       "future": "Nouvelle version de l’étude de couverture à fournir pour couvrir jusqu’au niveau sol pour l'aéroport. Recherche dans le stock DTI d'un pylonet ou d'un équivalent qui ferait l'affaire.",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "armand-s08",
@@ -58,7 +163,24 @@
       "title": "Station expérimentale DTI",
       "done": "Modification des plans en réunion interne Air-Sol.",
       "future": "En attente de retour d'Ineo.",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_i2nz0e4i",
@@ -67,7 +189,24 @@
       "title": "BIOME",
       "done": "Amélioration de l'ergonomie de l'outil. Présentation/Formation pour l'équipe. il est utilisé quotidiennement pour Air-Sol.",
       "future": "Quelques erreurs de lien sont faites par l'outil, il manque les maintenances et des sections sont à supprimer.",
-      "effort": "heavy"
+      "effort": "heavy",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_u5w9bf5l",
@@ -76,7 +215,24 @@
       "title": "TAIGA",
       "done": "NA",
       "future": "Compléter la bibliothèque des éléments",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_nccw0c7b",
@@ -85,7 +241,24 @@
       "title": "Toundra",
       "done": "Petit outil pour éviter d'oublier les cas d'intermodulation avec la détresse, plus ergonomique que SAVANN en première approche",
       "future": "NA",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_ywvscbrx",
@@ -94,7 +267,24 @@
       "title": "Lognes",
       "done": "CR de déplacement et debriefing\nDemande de changement d'une fréquence au site.\nLes relais des recepteurs étaient à changer, c'est la source la plus probable du défaut.",
       "future": "Sujet clos mais la problématique de brouillage avec la détresse pourrait revenir sur d’autres sites",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_7i43il0j",
@@ -103,7 +293,24 @@
       "title": "Réunion interne",
       "done": "Sujet Digiconf V3, trouver une alternative pour mettre à jour facilement et régulièrement par les centres les données de ref Freq.",
       "future": "Préparer une réunion avec Resca pour voir si leur solution est compatible avec notre besoin.",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_4jsuqkfq",
@@ -112,7 +319,24 @@
       "title": "Guyanne",
       "done": "Tracé de couverture pour deux AAV de Guyane.\nRédaction d'un doc de présentation et avis sur leur mise en climax.",
       "future": "NA",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_id75cjuj",
@@ -121,7 +345,24 @@
       "title": "Autre AAV",
       "done": "Suivi et participation à des réunions d'autres AAV :  Tanville, Figari, MLE CRNA SO, Beauvais.",
       "future": "",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     },
     {
       "id": "id_uyt3wzqh",
@@ -130,7 +371,24 @@
       "title": "Suivi d'activité",
       "done": "Adaptation de l'outil de suivi crée pour Air-Sol pour les équipes de Catia et de Centralisation.",
       "future": "Fiabiliser le stockage des données et l'adapter pour On-X CVL",
-      "effort": "light"
+      "effort": "light",
+      "status": "Non renseigné",
+      "priority": "Non renseignée",
+      "start": "",
+      "due": "",
+      "taskType": "",
+      "contact": "",
+      "reference": "",
+      "meeting": "",
+      "archived": false,
+      "assignments": [
+        {
+          "memberId": "armand",
+          "weight": 100,
+          "progress": null
+        }
+      ],
+      "notes": {}
     }
   ]
 }
