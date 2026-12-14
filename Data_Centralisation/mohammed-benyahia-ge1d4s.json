@@ -7,15 +7,6 @@
   "remark": "Priorité actuelle donnée aux exigences VCS Relay et aux essais RTC/Digivoi (SNOM) au laboratoire.",
   "availability": [
     {
-      "id": "id_0pav2i23",
-      "type": "Congé",
-      "start": "2026-11-18",
-      "end": "2026-11-20",
-      "relay": "",
-      "part": "Journée",
-      "note": ""
-    },
-    {
       "id": "id_920m7nxb",
       "type": "Congé",
       "start": "2026-12-03",
