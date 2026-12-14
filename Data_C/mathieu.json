@@ -95,6 +95,15 @@
       "done": "- Test à partir du local opérateur au cube jusqu'au labo DTI pour tester la continuité du cablage \n=> Câblage OK mais pas assez de tension perçu au labo DTI.\n=> Décision de déplacement la plug T0 au labo DTI",
       "future": "",
       "effort": "light"
+    },
+    {
+      "id": "id_laqp40l3",
+      "category": "Labo DTI",
+      "customCategory": "",
+      "title": "PC Wireshark",
+      "done": "- Définition d'une architecture pour le PC Wireshark\n- Installation et câblage du PC\n- Installation de Ubuntu Server 26.04.1 LTS\n- Installation de  Chronyc pour NTP\n- Installation de Tcpdump pour la capture\n- Écriture d'un script pour l'automatisation de la capture, l'archivage et la suppression des fichiers de manière rotation",
+      "future": "- Test en RUN en cours -> analyse à faire",
+      "effort": "light"
     }
   ]
 }
