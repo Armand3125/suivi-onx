@@ -32,6 +32,24 @@
       "relay": "",
       "part": "Journée",
       "note": "Noël"
+    },
+    {
+      "id": "id_5q4brenl",
+      "type": "Déplacement",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
+      "relay": "",
+      "part": "Journée",
+      "note": "La Réunion"
+    },
+    {
+      "id": "id_ecn4uq22",
+      "type": "Déplacement",
+      "start": "2027-01-08",
+      "end": "2027-01-08",
+      "relay": "",
+      "part": "Journée",
+      "note": "La Réunion"
     }
   ],
   "activities": [
