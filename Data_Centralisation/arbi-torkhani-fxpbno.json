@@ -99,13 +99,8 @@
       "assignments": [
         {
           "memberId": "arbi-torkhani-fxpbno",
-          "weight": 50,
+          "weight": 100,
           "progress": 100
-        },
-        {
-          "memberId": "mohammed-benyahia-ge1d4s",
-          "weight": 50,
-          "progress": 0
         }
       ],
       "notes": {
