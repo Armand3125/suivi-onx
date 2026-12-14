@@ -162,11 +162,11 @@
       "category": "Autre",
       "customCategory": "RTC",
       "title": "RTC 003 | Préparer la configuration des sites de Reims et Bordeaux",
-      "done": "Échanges réalisés avec les équipes de Reims et de Bordeaux afin de préparer le remplacement des équipements RTC. Pour Reims, les informations nécessaires à la préparation de la configuration ont été récupérées.  \nPour Bordeaux, une réunion a permis de réaliser un premier état des lieux de l’installation existante et d’identifier les principaux équipements et contraintes à prendre en compte.",
-      "future": "À l’issue de la campagne de tests, commencer la configuration des équipements destinés à Reims à partir des informations déjà recueillies. Effectuer le déplacement à Bordeaux afin de compléter l’état des lieux, valider avec le site les modalités d’installation du matériel et récupérer les informations nécessaires avant de démarrer sa configuration.",
+      "done": "Échanges réalisés avec les équipes de Reims et de Bordeaux afin de préparer le remplacement des équipements RTC.\nPour Reims, les informations nécessaires à la préparation de la configuration ont été récupérées.\n\nPour Bordeaux, déplacement sur site le 10/12/2026 avec réalisation d'un état des lieux des deux baies SPINET/Transition. Identification des contraintes d'implantation, de réseau et d'énergie. Étude de trois scénarios d'intégration des switches et proposition d'une architecture énergétique adaptée à l'existant. Récupération de la répartition des 50 liaisons BCB sur les quatre MP516 et identification d'un besoin potentiel de spare. Identification des points de vigilance concernant la double alimentation des équipements et la diversification des accès opérateurs. Rédaction et diffusion d'un compte rendu de visite présentant les solutions envisagées et les actions restantes.",
+      "future": "À l'issue de la campagne de tests, commencer la configuration des équipements destinés à Reims à partir des informations déjà recueillies.\n\nPour Bordeaux, mettre à jour les schémas d'implantation et de câblage interne, faire valider le scénario réseau et l'architecture énergétique avec les équipes concernées, notamment INS. Confirmer le besoin de spare et étudier avec TRS la possibilité de diversifier les accès opérateurs. Finaliser les prérequis nécessaires avant de démarrer la configuration des équipements.",
       "effort": "heavy",
-      "status": "Non renseigné",
-      "priority": "Non renseignée",
+      "status": "En cours",
+      "priority": "Haute",
       "start": "",
       "due": "",
       "taskType": "",
@@ -178,7 +178,7 @@
         {
           "memberId": "mohammed-benyahia-ge1d4s",
           "weight": 100,
-          "progress": null
+          "progress": 80
         }
       ],
       "notes": {}
