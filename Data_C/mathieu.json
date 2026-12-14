@@ -2,19 +2,10 @@
   "id": "mathieu",
   "name": "Mathieu Monjardet",
   "load": 2,
-  "travel": "- Bordeaux 17 au 20 novembre : CRA + Mise à jour CATIA N\n- Blagnac 24 ou 25 novembre : Installation des équipements de transition + table OPE + Préparation MoM\n- Blagnac 1er décembre : Préparation MoM + CRA\n- ",
+  "travel": "- Bordeaux 17 au 20 novembre : CRA + Mise à jour CATIA N\n- Blagnac 24 ou 25 novembre : Installation des équipements de transition + table OPE + Préparation MoM\n- Blagnac 1er décembre : Préparation MoM + CRA\n- Bordeaux 7 janvier : GT Transition + CRA\n- Blagnac 8 et 9 décembre : Préparation MoM + Installation SUPV",
   "leave": "- 9 novembre\n- Noël au moins une semaine",
   "remark": "- Forte activité prévu sur Bordeaux au T1 2027 avec les UOP Contrôle\n- Reprise des activités sur CATIA Toulouse en cours suite au départ de Alexandra.\n- Passation des activités sur CATIA Lyon à faire avec Bachar.",
   "activities": [
-    {
-      "id": "id_vjarlm41",
-      "category": "CATIA Bordeaux",
-      "customCategory": "",
-      "title": "Atelier de configuration",
-      "done": "- Déplacement 14 au 16 octobre \n- Aide à la mise à jour de la configuration OPE Bordeaux : mise à jour conf téléphonie, radio, cahier de touche, rôle ...",
-      "future": "",
-      "effort": "heavy"
-    },
     {
       "id": "id_jfq4si37",
       "category": "Secbox",
