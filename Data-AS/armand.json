@@ -23,6 +23,15 @@
       "relay": "",
       "part": "Journée",
       "note": "Noël"
+    },
+    {
+      "id": "id_8hyoqagd",
+      "type": "Congé",
+      "start": "2027-01-01",
+      "end": "2027-01-01",
+      "relay": "",
+      "part": "Journée",
+      "note": "Noël"
     }
   ],
   "activities": [
