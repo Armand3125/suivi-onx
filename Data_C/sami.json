@@ -21,7 +21,7 @@
       "customCategory": "Montée en compétence sur architecture CATIA",
       "title": "Montée en compétence",
       "done": "- Lecture note d'architecture CATIA \n- Échanges et formation avec Bachar et Guillaume\n- lecture de la doctrine AIR-SOL. \n- Gestion de Stock: état de lieu des équipements livrés/ restants en stock et mise à jour Maximat en cas d'incohérence.",
-      "future": "- Continuer la montée en compétence sur l'architecture CATIA",
+      "future": "- Continuer la montée en compétence sur l'architecture CATIA\n- dérouler l'installation des équipements de transitions (SIP PROXY et MEDIANTS) et réaliser",
       "effort": "heavy"
     }
   ]
