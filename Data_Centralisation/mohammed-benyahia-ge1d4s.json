@@ -329,7 +329,7 @@
       "contact": "",
       "reference": "",
       "meeting": "",
-      "archived": false,
+      "archived": true,
       "assignments": [
         {
           "memberId": "mohammed-benyahia-ge1d4s",
