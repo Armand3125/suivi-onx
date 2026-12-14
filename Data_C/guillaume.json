@@ -7,15 +7,6 @@
   "remark": "",
   "activities": [
     {
-      "id": "id_vowubjie",
-      "category": "CATIA Nantes",
-      "customCategory": "",
-      "title": "Configuration BAIE SAT",
-      "done": "Modification de la configuration OPE de Nantes avec les modifications des IP Radios pour la Baie Sat.",
-      "future": "",
-      "effort": "light"
-    },
-    {
       "id": "id_dlz74zto",
       "category": "CATIA Nantes",
       "customCategory": "",
