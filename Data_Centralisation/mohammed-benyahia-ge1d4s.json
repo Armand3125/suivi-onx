@@ -243,8 +243,8 @@
       "done": "Relecture du cahier de besoin et des fonctions de haut niveau.",
       "future": "Poursuivre la relecture, consolider le document et commenter.",
       "effort": "light",
-      "status": "Non renseigné",
-      "priority": "Non renseignée",
+      "status": "En cours",
+      "priority": "Moyenne",
       "start": "",
       "due": "",
       "taskType": "",
@@ -255,8 +255,13 @@
       "assignments": [
         {
           "memberId": "mohammed-benyahia-ge1d4s",
-          "weight": 100,
-          "progress": null
+          "weight": 50,
+          "progress": 20
+        },
+        {
+          "memberId": "arbi-torkhani-fxpbno",
+          "weight": 50,
+          "progress": 100
         }
       ],
       "notes": {}
