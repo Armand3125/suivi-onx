@@ -41,6 +41,15 @@
       "relay": "",
       "part": "Journée",
       "note": ""
+    },
+    {
+      "id": "id_8v4e5jek",
+      "type": "Déplacement",
+      "start": "2026-12-10",
+      "end": "2026-12-10",
+      "relay": "",
+      "part": "Journée",
+      "note": "CRNA BDX"
     }
   ],
   "activities": [
