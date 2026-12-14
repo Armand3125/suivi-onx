@@ -113,6 +113,15 @@
       "done": "Formation continue de SAMI. Temps estimé : 1 demi journée par semaine minimum",
       "future": "Aide à l'installation et configuration d'une plateforme transition.",
       "effort": "light"
+    },
+    {
+      "id": "id_jaa1p5i3",
+      "category": "Transition",
+      "customCategory": "",
+      "title": "Outil installation, configuration Transition",
+      "done": "Sur principe similaire à l'outil CATIA IHM DESIGN, développement d'un outil web permettant de centraliser les informations sur l'installation, la configuration et l'utilisation de toute la plateforme transition :\n- Médiant\n- Sip Proxy\n- Switch Netgear\n- PC Transition",
+      "future": "Sami va dérouler entièrement le process d'installation et de configuration d'une plateforme transition. Il viendra renseigner cet outil directement.",
+      "effort": "light"
     }
   ]
 }
