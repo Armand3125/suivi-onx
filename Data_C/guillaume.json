@@ -104,6 +104,15 @@
       "done": "Développement d'un outil visant à simplifier la définition des Missions sur CATIA Main en représentant l'IHM du PO.\n\nPermet au site de créer sa conf de missions intégrant : \n- les rôles\n- les cahiers de touches radio\n- les cahiers de touches téléphones\n\nPrésenté à Lille et retour très positif. L'outil sera utilisé par la détachée du contrôle pour créer ses missions et cahiers de touche.\n\nPrésenté également à Nantes avec la conf déjà enregistrée.",
       "future": "Essayer d'aller plus loin en faisant en sorte que l'outil vienne ensuite directement modifier les fichiers de conf XML du Main.",
       "effort": "light"
+    },
+    {
+      "id": "id_8em9eiav",
+      "category": "Autre",
+      "customCategory": "Formation SAMI",
+      "title": "Formation SAMI",
+      "done": "Formation continue de SAMI. Temps estimé : 1 demi journée par semaine minimum",
+      "future": "",
+      "effort": "light"
     }
   ]
 }
