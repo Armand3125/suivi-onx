@@ -41,6 +41,15 @@
       "relay": "",
       "part": "Journée",
       "note": ""
+    },
+    {
+      "id": "id_l10qbky3",
+      "type": "Déplacement",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "relay": "",
+      "part": "Journée",
+      "note": "Paris (Farman)"
     }
   ],
   "activities": [
