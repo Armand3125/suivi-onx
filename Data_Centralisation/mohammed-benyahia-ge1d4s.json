@@ -275,7 +275,7 @@
       "future": "Poursuivre la coordination avec Arbi et TRS, accompagner la mise en place des liaisons et vérifier leur disponibilité pour les futurs essais.",
       "effort": "heavy",
       "status": "Non renseigné",
-      "priority": "Non renseignée",
+      "priority": "Moyenne",
       "start": "",
       "due": "",
       "taskType": "",
@@ -287,12 +287,12 @@
         {
           "memberId": "mohammed-benyahia-ge1d4s",
           "weight": 50,
-          "progress": 100
+          "progress": 70
         },
         {
           "memberId": "arbi-torkhani-fxpbno",
           "weight": 50,
-          "progress": 100
+          "progress": 70
         }
       ],
       "notes": {}
