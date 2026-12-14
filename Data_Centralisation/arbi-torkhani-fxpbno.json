@@ -86,7 +86,7 @@
       "title": "Cent - 002 Sourcing STAR",
       "done": "Présentation des besoins et animation des ateliers avec les intégrateurs et les industriels.",
       "future": "Atelier de présentation du STAR avec R&S le 23/11",
-      "effort": "heavy",
+      "effort": "light",
       "status": "En cours",
       "priority": "Haute",
       "start": "",
@@ -100,12 +100,12 @@
         {
           "memberId": "arbi-torkhani-fxpbno",
           "weight": 50,
-          "progress": 40
+          "progress": 100
         },
         {
           "memberId": "mohammed-benyahia-ge1d4s",
           "weight": 50,
-          "progress": 90
+          "progress": 20
         }
       ],
       "notes": {
