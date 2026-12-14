@@ -95,6 +95,15 @@
       "done": "- Installation de la table OPE (Câblage, étiquetage, KVM ...) avec tous les clients \n- Installation des équipements de transition et câblage\n- Mise à niveau de la conf Secours OPE\n- Mise à niveau de la conf Normal OPE\n- Mise à niveau de la conf baie SAT\n- Test de la radio \n- Test du patch NARCISSE (KO pour le moment)\n- Suivi du déploiement SUPV",
       "future": "- Conf + Test de la téléphonie\n- Test NARCISSE\n- Test SECBOX + Anemone\n- Test NTP",
       "effort": "heavy"
+    },
+    {
+      "id": "id_3rvfm0hr",
+      "category": "Labo DTI",
+      "customCategory": "",
+      "title": "Suivi du déploiement du T0 labo",
+      "done": "- Test à partir du local opérateur au cube jusqu'au labo DTI pour tester la continuité du cablage \n=> Câblage OK mais pas assez de tension perçu au labo DTI.\n=> Décision de déplacement la plug T0 au labo DTI",
+      "future": "",
+      "effort": "light"
     }
   ]
 }
