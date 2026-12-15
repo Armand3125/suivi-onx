@@ -64,9 +64,9 @@
       "id": "id_834cfnhz",
       "category": "Transition",
       "customCategory": "",
-      "title": "Transition CATIA",
-      "done": "-Préparation du simulateur RENAR afin de permettre l’accueil des connexions des SIP Proxy des trois sites au niveau du switch.",
-      "future": "-Configuration des SIP Proxy Transition afin de réaliser des tests de charge à l’aide de la pondeuse/receveuse d’appels.",
+      "title": "Transition CATIA/LABO",
+      "done": "",
+      "future": "- Installer un SIP Proxy de test au laboratoire et réaliser les essais nécessaires afin de valider et de consolider la procédure d’installation des futurs équipements de transition sur les prochains sites.",
       "effort": "heavy"
     }
   ]
