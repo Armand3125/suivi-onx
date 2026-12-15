@@ -68,6 +68,15 @@
       "done": "",
       "future": "- Installer un SIP Proxy de test au laboratoire et réaliser les essais nécessaires afin de valider et de consolider la procédure d’installation des futurs équipements de transition sur les prochains sites.",
       "effort": "heavy"
+    },
+    {
+      "id": "id_f5igaxm0",
+      "category": "Labo DTI",
+      "customCategory": "",
+      "title": "Evolution de la solution de gestion des appels",
+      "done": "",
+      "future": "- Travailler sur l’évolution de la solution de gestion des appels en développant des scripts Python pour remplacer les machines virtuelles (VM), afin d’alléger l’architecture et d’optimiser les ressources de l’outil.",
+      "effort": "light"
     }
   ]
 }
