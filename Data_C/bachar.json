@@ -56,7 +56,7 @@
       "category": "CATIA Marseille",
       "customCategory": "",
       "title": "Transition Marseille",
-      "done": "-Terminer  la rédaction de la note de transition de Marseille et préparation du groupe de travail (GT) de transition. \n- Installation et configuration des SIP Proxies de transition de Marseille, ainsi que configuration des Mediants et des différents équipements associés à la transition.\n-Préparation le support de présentation pour la prochaine GT Transition à Marseille(17 décembre) à Marseille.",
+      "done": "-Terminer  la rédaction de la note de transition de Marseille et préparation du groupe de travail (GT) de transition. \n- Installation et configuration des SIP Proxies de transition de Marseille, ainsi que configuration des Mediants et des différents équipements associés à la transition.\n-Préparation le support de présentation pour la prochaine GT Transition à Marseille(17 décembre) à Marseille.\n- Réaliser des tests d’appels à l’aide de la pondeuse d’appels afin de valider le fonctionnement des SIP Proxies de Marseille et de Nantes.",
       "future": "- Poursuivre l’intégration des éléments restant à compléter dans la note de transition de Marseille, à la suite des échanges et décisions issus du GT Transition.",
       "effort": "heavy"
     },
